@@ -36,7 +36,7 @@
 
     <modules>
         <module>apache.dbcp</module>
-        <module>apache.poi</module>
+        <module>fastexcel</module>
         <module>gis</module>
         <module>graphql</module>
         <module>jetty.server</module>
