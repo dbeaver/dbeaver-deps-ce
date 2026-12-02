@@ -25,7 +25,7 @@
     <!-- composite bundles -->
     <plugin id="org.jkiss.bundle.logback" version="0.0.0" />
     <plugin id="org.jkiss.bundle.apache.dbcp" version="0.0.0" />
-    <plugin id="org.jkiss.bundle.apache.poi" version="0.0.0" />
+    <plugin id="org.jkiss.bundle.fastexcel" version="0.0.0" />
     <plugin id="org.jkiss.bundle.gis" version="0.0.0" />
     <plugin id="org.jkiss.bundle.graphql" version="0.0.0" />
     <plugin id="org.jkiss.bundle.jetty.server" version="0.0.0" />
